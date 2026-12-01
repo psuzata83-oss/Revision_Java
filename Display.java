@@ -2,6 +2,7 @@
 import java.util.Scanner;
 
 
+
 class Display{
     public static void main(String[] args) {
         String name;
