@@ -1,12 +1,26 @@
-//1. **Assignment Operators:** Declare an integer variable with an initial value of 20. Perform the following operations and display the result after each operation:
+
   //  - `+= 5`
   //  - `-= 3`
    // - `*= 2`
    // - `/= 4`
    // - `%= 3`
-   class Assignment{
+ public class Assignment {
     public static void main(String[] args) {
-        
-        
+        int a = 20;
+
+        a += 5;
+        System.out.println("After += 5: " + a);
+
+        a -= 3;
+        System.out.println("After -= 3: " + a);
+
+        a *= 2;
+        System.out.println("After *= 2: " + a);
+
+        a /= 4;
+        System.out.println("After /= 4: " + a);
+
+        a%= 3;
+        System.out.println("After %= 3: " + a);
     }
-   }
+}
