@@ -4,3 +4,9 @@
    // - `*= 2`
    // - `/= 4`
    // - `%= 3`
+   class Assignment{
+    public static void main(String[] args) {
+        
+        
+    }
+   }
