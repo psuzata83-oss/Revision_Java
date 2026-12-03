@@ -23,6 +23,6 @@ public class ElectricityBill {
 
         System.out.println("Total Electricity Bill = Rs. " + bill);
 
-        input.close();
+    
     }
 }
